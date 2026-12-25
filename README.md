@@ -60,3 +60,11 @@ profit rules, log JSON round-trip, leaderboard accounting, version comparison.
 `src/bot-interface.js`, `src/duel-log-export-import.js`), `main.ts` hands in
 `game/`, `screenshots/` and `dossier.json`, `screenshots/` four PNGs
 (1-arena cover, 2-replay, 3-leaderboard, 4-version-comparison), MIT `LICENSE`.
+
+## make.fun entry
+
+[![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/wenzhuba/botarena/rank.svg)
+![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/wenzhuba/botarena/reward.svg)
+
+Bounty: https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
